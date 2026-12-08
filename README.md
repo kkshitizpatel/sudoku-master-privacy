@@ -1,4 +1,3 @@
-# sudoku-master-privacy
 # Privacy Policy & Terms of Service — Sudoku Master
 
 **Effective Date:** December 8, 2026  
